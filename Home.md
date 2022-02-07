@@ -1,6 +1,6 @@
 # How to start a Blog in 3 easy step
  [GitHub](https://github.com/)
-1. [Get a domain name and web hosting](Get a domain name and web hosting)
+1. [Get a domain name and web hosting](#Get a domain name and web hosting)
 
 1. Install and setup WordPress
 
