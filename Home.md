@@ -6,6 +6,8 @@
 
 1. [Choose a word press blog theme](#Choose-a-word-press-blog-theme)
 
+1. [Customize blog in Wordpress](### Customize-blog-in-Wordpress)
+
 ## Get a domain name and web hosting
 
 1. go to hostinger and choose a WordPress hosting plan.
@@ -60,3 +62,14 @@ Note:
 1. Create the needed page and change the colors to suit your brand.
 
 1. Add content, such as text and design.
+
+## Customize blog in Wordpress
+
+1. go to Appearance tab on the left menu of your blog admintrator area.Click on Customize
+
+Note: Customization options available 
+
+Site Title and Tagline | to change title and subtitle that appear at the top of the site 
+---|---
+Color| change color of the header text or background
+---|---
