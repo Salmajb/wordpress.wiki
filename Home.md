@@ -10,7 +10,13 @@
 
 ## Get a domain name and web hosting
 
-1. go to hostinger and choose a WordPress hosting plan.
+1. Find WordPress and click select.
+
+1. Click Install.
+
+    ![pic3](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2021/01/WP-installation-768x644.png)
+
+1. Choose a WordPress hosting plan.
 
     ![pic1](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2021/01/WordPress-Hosting-768x343.png)
 
@@ -22,21 +28,15 @@
 
     ![pic2](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2021/01/WP-plugin-768x277.png)
 
-1. Find WordPress and click select.
-
-1. fill the required fields and click Install.
-
-    ![pic3](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2021/01/WP-installation-768x644.png)
-
 1. Log into WordPress account and go to main dashboard.On the side menu, go to settings-->Reading
 
-1. On the reading settings page, scroll down to bottom and make sure the searchengine visibility box is unchecked. 
+1. On the reading settings page, scroll down to bottom and make sure the search engine visibility box is unchecked. 
 
     ![pic4](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2021/01/indexing-768x205.png)
 
 1. Select save.
 
-1. Within the settingd of your WordPress dashboard, press on Permalinks.
+1. Within the setting of your WordPress dashboard, press on Permalinks.
 
     ![pic5](https://www.hostinger.com/tutorials/wp-content/uploads/sites/2/2021/01/permalinks-768x304.png)
 
