@@ -67,9 +67,15 @@ Note:
 
 1. go to Appearance tab on the left menu of your blog admintrator area.Click on Customize
 
-Note: Customization options available 
-
+Note: Customization options available are
+Options | features
+---|---
 Site Title and Tagline | to change title and subtitle that appear at the top of the site 
 ---|---
 Color| change color of the header text or background
 ---|---
+Header Image |to add image to your header
+---|---
+Background Image | used to add image as background instead of solid colour 
+---|---
+Navigation| used to add navigation menu that  is required for easy access
