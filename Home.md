@@ -65,7 +65,9 @@ Note:
 
 ## Customize blog in Wordpress
 
-1. go to Appearance tab on the left menu of your blog admintrator area.Click on Customize
+1. go to Appearance tab on the left menu of your blog admintrator area. Click on Customize
+
+![pic8](https://www.theblogstarter.com/wp-content/uploads/2015/03/wp-theme-install-11.jpg)
 
     Note: Customization options available are
     Options | features
@@ -77,6 +79,8 @@ Note:
     Navigation| used to add navigation menu that  is required for easy access
 
 1. to add widgets, click and then click main sidebar
+
+![pic9](https://www.theblogstarter.com/wp-content/uploads/2015/05/customize-wordpress-2-1024x548.png)
  
 * default 3 widgets are found: Search, Archives and meta appear on the site in the right sidebar area. 
 
