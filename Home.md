@@ -67,7 +67,7 @@ Note:
 
 1. go to Appearance tab on the left menu of your blog admintrator area. Click on Customize
 
-![pic8](https://www.theblogstarter.com/wp-content/uploads/2015/03/wp-theme-install-11.jpg)
+    ![pic8](https://www.theblogstarter.com/wp-content/uploads/2015/03/wp-theme-install-11.jpg)
 
     Note: Customization options available are
     Options | features
