@@ -22,7 +22,7 @@
 
 1. Finish the registration process and log in to your account.
 
-## Install and setup WordPress333
+## Install and setup WordPress
 
 1. Scroll down the panel until you see the website category. Click on Auto Installer.
 
