@@ -6,7 +6,7 @@
 
 1. [Choose a word press blog theme](#Choose-a-word-press-blog-theme)
 
-1. [Customize blog in Wordpress](### Customize-blog-in-Wordpress)
+1. [Customize blog in Wordpress](##Customize-blog-in-Wordpress)
 
 ## Get a domain name and web hosting
 
