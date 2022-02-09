@@ -6,7 +6,7 @@
 
 1. [Choose a word press blog theme](#Choose-a-word-press-blog-theme)
 
-1. [Customize blog in Wordpress](##Customize-blog-in-Wordpress)
+1. [Customize blog in Wordpress](#Customize-blog-in-Wordpress)
 
 ## Get a domain name and web hosting
 
@@ -67,16 +67,16 @@ Note:
 
 1. go to Appearance tab on the left menu of your blog admintrator area.Click on Customize
 
-Note: Customization options available are
-Options | features
----|---
-Site Title and Tagline | to change title and subtitle that appear at the top of the site 
-Color| change color of the header text or background
-Header Image |to add image to your header
-Background Image | used to add image as background instead of solid colour 
-Navigation| used to add navigation menu that  is required for easy access
+    Note: Customization options available are
+    Options | features
+    ---|---
+    Site Title and Tagline | to change title and subtitle that appear at the top of the site 
+    Color| change color of the header text or background
+    Header Image |to add image to your header
+    Background Image | used to add image as background instead of solid colour 
+    Navigation| used to add navigation menu that  is required for easy access
 
-1.to add widgets, click and then click main sidebar
+1. to add widgets, click and then click main sidebar
  
 * default 3 widgets are found: Search, Archives and meta appear on the site in the right sidebar area. 
 
