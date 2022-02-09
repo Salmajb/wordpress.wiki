@@ -71,11 +71,17 @@ Note: Customization options available are
 Options | features
 ---|---
 Site Title and Tagline | to change title and subtitle that appear at the top of the site 
----|---
 Color| change color of the header text or background
----|---
 Header Image |to add image to your header
----|---
 Background Image | used to add image as background instead of solid colour 
----|---
 Navigation| used to add navigation menu that  is required for easy access
+
+1.to add widgets, click and then click main sidebar
+ 
+* default 3 widgets are found: Search, Archives and meta appear on the site in the right sidebar area. 
+
+* to add recent post which will create link to recent posts in the sidebar area.
+
+* to add Calender widgets to show the current month's calendar and click save and publish button.
+
+Note: There are variety of other widgets you can add if required.
